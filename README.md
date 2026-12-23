@@ -23,3 +23,7 @@ To follow the system appearance, the same way Cursor does with `window.autoDetec
   }
 }
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
